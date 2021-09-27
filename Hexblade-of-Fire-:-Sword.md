@@ -1,4 +1,4 @@
-Tier I : Nether BroadSword
+## Tier I : Nether BroadSword
 
 Base attack = 7
 
@@ -8,7 +8,7 @@ Devotion scaling = dev/20
 Extra damage on hit = (only awake) Lava dev/20 
 Extra effects = (only awake) 2 sec fire aspect
 
-Tier II : Tongue of Asar
+## Tier II : Tongue of Asar
 
 Base attack = 8
 
