@@ -2,13 +2,14 @@
 
 Base attack = 7
 
-Extra damage on hit = (only awake) Lava dev/20 
-
 Extra effects = (only awake) 2 sec fire aspect
 
 ### Default Config:
 
 Devotion scaling = dev/20
+
+Extra damage on hit = (only awake) Lava dev/20 
+
 
 ## Tier II : Tongue of Asar
 
