@@ -20,6 +20,8 @@ Extra damage on hit = (only awake) Anvil 2.0 fixed
 
 Base attack = 9
 
+Base mining speed = 8
+
 Extra effects = 15 sec weakness (only awake)
 ### Default devotion scaling Config:
 
