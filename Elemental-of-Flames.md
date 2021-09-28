@@ -15,3 +15,6 @@
 ### How to Spawn
 
 You will need to have at least 10 health points of sacrifice and use two soul bait in the brazier.
+
+### Drops
+A Soul of an Elemental, drop not guaranteed.
