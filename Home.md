@@ -1,3 +1,3 @@
 Welcome to the Hexblades wiki!
 
-Totally WIP right now.
+Still WIP right now, check the sidebar for the existing pages.
