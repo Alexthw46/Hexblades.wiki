@@ -20,10 +20,7 @@ Extra damage on hit = (only awake) Anvil 2.0 fixed
 
 Base attack = 9
 
-Extra effects = 3 sec fire aspect
-
-Bonus effects: Fire Resistance
-
+Extra effects = 15 sec weakness (only awake)
 ### Default devotion scaling Config:
 
 Damage bonus = dev/15
