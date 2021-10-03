@@ -4,8 +4,8 @@
 ## [[The Hexblades]]
 *  [[Hexblade of Fire : Sword ]]
 *  [[Hexblade of Ice : Katana ]]
-*  [[Hexblade of Water : Saber/Cutlass ]]
-*  [[Hexblade of Earth: Mallet/HammerDrill ]]
+*  [[Hexblade of Water : Cutlass ]]
+*  [[Hexblade of Earth: Hammer ]]
 *  [[Hexblade of Thunder & Lightning: Dual weapons ]]
 *  [[Hexblade of Blood : Sapping upgrade]] - NYI
 *  [[Hexblade of Souls : Tyrving upgrade]] - Malum NYI
