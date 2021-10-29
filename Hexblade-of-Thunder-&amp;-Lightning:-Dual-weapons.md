@@ -4,7 +4,7 @@ Base damage = 5
 Special effect : Hitting an enemy that is under "charged" debuff will cause a discharge, dealing extra damage.
 ### Left hand : Bolt
 Base damage = 2
-If Dual Wielding Combat not avaible, you can hold and release to fire a fulgor projectile that damages and charges enemies.
+You can hold and release to fire a fulgor projectile that deals lightning damage. Hitting with a projectile or with the dagger (with a mod that enables left hand attacks), the debuff "charged" will be applied.
 
 ### Default devotion scaling Config :
 Damage bonus = dev/30
