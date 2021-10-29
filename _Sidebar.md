@@ -7,8 +7,8 @@
 *  [[Hexblade of Water : Cutlass ]]
 *  [[Hexblade of Earth: Hammer ]]
 *  [[Hexblade of Thunder & Lightning: Dual weapons ]]
-*  [[Hexblade of Blood : Sapping upgrade]] - NYI
-*  [[Hexblade of Souls : Tyrving upgrade]] - Malum NYI
+*  [[Hexblade of Blood : Sapping upgrade]]
+*  [[Hexblade of Souls : Tyrving upgrade]] - planned for Malum 1.0
 
 ## Magical Devices
 * [[Urn of Endless Waters]]
